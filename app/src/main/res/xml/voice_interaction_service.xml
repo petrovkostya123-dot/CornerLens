@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="ua.cornerlens.app.CornerVoiceInteractionSessionService"
+    android:recognitionService="ua.cornerlens.app.StubRecognitionService"
+    android:settingsActivity="ua.cornerlens.app.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="false" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CornerLens</string>
+    <string name="accessibility_label">CornerLens — знімок для Google Об’єктива</string>
+    <string name="accessibility_desc">Робить миттєвий знімок екрана лише під час свайпу з кута і відкриває його в Google Об’єктиві. Не читає текст у фоні.</string>
+</resources>
